@@ -1,0 +1,10 @@
+.env
+/logs
+/dags/__pycache__/
+/plugins
+/venv/
+/.venv/
+/dags/weather.py
+/dags/roughwork.ipynb
+/dags/.env
+/config
